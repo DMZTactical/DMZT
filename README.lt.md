@@ -8,11 +8,11 @@
 <p align="center"><a href="README.md">English</a> · <strong>Lietuvių</strong> · <a href="https://dmzt.app/lt/">Svetainė</a> · <a href="#duk">DUK</a></p>
 
 <p align="center">
-<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-Installer.exe"><img src="media/hajin-install-0-9-59-lt.svg" width="330" alt="Atsisiųsk DMZT.APP-Installer.exe. Bandomoji versija 0.9.59-beta.1, Windows x64."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-Installer.exe"><img src="media/hajin-install-0-9-60-lt.svg" width="330" alt="Atsisiųsk DMZT.APP-Installer.exe. Bandomoji versija 0.9.60-beta.1, Windows x64."></a>
 <a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-0.9.59-beta.1-mac.dmg"><img src="media/hajin-mac-0-9-59-lt.svg" width="330" alt="Atsisiųsk Mac versiją. Bandomoji versija 0.9.59-beta.1, macOS 12 ar naujesnė, Apple silicon ir Intel."></a>
 <br>
 <a href="https://discord.gg/PzCZNqmybB"><img src="media/hajin-community-r2-lt.svg" width="330" alt="Prisijunk prie DMZ Tactical bendruomenės Discord serveryje: pasiūlymai ir naujienos."></a>
-<a href="https://github.com/DMZTactical/DMZT/releases/tag/v0.9.59-beta.1"><img src="media/hajin-r3-notes-lt.svg" width="330" alt="Kas naujo: šios versijos pakeitimai GitHub svetainėje."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/tag/v0.9.60-beta.1"><img src="media/hajin-r3-notes-lt.svg" width="330" alt="Kas naujo: šios versijos pakeitimai GitHub svetainėje."></a>
 </p>
 
 # DMZ Tactical – Hajin žemėlapis, daiktų paieška ir reido planas MW4 DMZ
@@ -54,7 +54,7 @@
 
 ## Nuo ko pradėti
 
-1. **Įdiek.** Atsisiųsk [DMZT.APP-Installer.exe](https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-Installer.exe) ir paleisk.
+1. **Įdiek.** Atsisiųsk [DMZT.APP-Installer.exe](https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-Installer.exe) ir paleisk.
 2. **Surask.** Ieškok rakto, daikto, vietovės ar langelio.
 3. **Spausk F8.** Žaidime nustatyk Borderless arba Windowed režimą ir reido metu paspausk F8.
 
@@ -74,8 +74,8 @@
 ## Kas toliau
 
 <picture>
-<source media="(max-width: 600px)" srcset="media/hajin-roadmap-1-0-r13-mobile-lt.jpg">
-<img src="media/hajin-roadmap-1-0-r13-lt.jpg" width="100%" alt="Planas iki 1.0, nupieštas kaip reido maršrutas Hajin žemėlapyje nuo infil iki exfil. 2 etapas, Weapon Builder: susidėk pats ginklą, Gunsmith kainos, Season 1 ginklai. 3 etapas, komandos paieška: viena eilė programai, F8 ir Discord; Duo ar Trio sudarome už tave; seni ir nauji Activision ID. 4 etapas, Mac: DMZ Tactical macOS kompiuteriuose ir mažesni atnaujinimai. 5 etapas, viena paskyra: planai ir sąrašai visuose kompiuteriuose, ta pati paskyra dmzt.app, išsaugoti operatoriai ir bruožai. 6 etapas, pagalbininkas, kuriama: DMZT Assistant atsako į klausimus pokalbyje, komplektas, kad nieko nepamirštum, priminimai paimti F8 lange ir &quot;Kas toliau?&quot;. 7 etapas, protingas reidas: maršrutas tavo daiktams, išėjimų laikrodis ir vietos kortelė F8 lange. 8 etapas, FOB: Stash patarėjas, ką parduoti ar pasilikti, operatorių MIA kaina ir Prestige. 9 etapas, komanda: bendras gyvas reido planas ir kas ką neša. 1.0 Beta: paskutiniai pataisymai prieš 1.0, patikrinta Windows ir Mac. 1.0 Pilna versija Windows ir Mac su kodo parašu pasirašytais diegikliais ir visu pagalbininku. Planai gali keistis.">
+<source media="(max-width: 600px)" srcset="media/hajin-roadmap-1-0-r14-mobile-lt.jpg">
+<img src="media/hajin-roadmap-1-0-r14-lt.jpg" width="100%" alt="Planas iki 1.0, nupieštas kaip reido maršrutas Hajin žemėlapyje nuo infil iki exfil. 2 etapas, Weapon Builder: susidėk pats ginklą, Gunsmith kainos, Season 1 ginklai. 3 etapas, komandos paieška: viena eilė programai, F8 ir Discord; Duo ar Trio sudarome už tave; seni ir nauji Activision ID. 4 etapas, Mac: DMZ Tactical macOS kompiuteriuose ir mažesni atnaujinimai. 5 etapas, viena paskyra: planai ir sąrašai visuose kompiuteriuose, ta pati paskyra dmzt.app, išsaugoti operatoriai ir bruožai. 6 etapas, pagalbininkas: DMZT Assistant atsako į klausimus pokalbyje, komplektas, kad nieko nepamirštum, priminimai paimti F8 lange ir &quot;Kas toliau?&quot;. 7 etapas, protingas reidas, kuriama: maršrutas tavo daiktams, išėjimų laikrodis ir vietos kortelė F8 lange. 8 etapas, FOB: Stash patarėjas, ką parduoti ar pasilikti, operatorių MIA kaina ir Prestige. 9 etapas, komanda: bendras gyvas reido planas ir kas ką neša. 1.0 Beta: paskutiniai pataisymai prieš 1.0, patikrinta Windows ir Mac. 1.0 Pilna versija Windows ir Mac su kodo parašu pasirašytais diegikliais ir visu pagalbininku. Planai gali keistis.">
 </picture>
 
 <p align="center">Naujienos – <a href="https://discord.gg/PzCZNqmybB">Discord serveryje</a>.</p>
@@ -88,8 +88,8 @@ Atverk Terminal aplanke su diegimo failu ir paleisk:
 Get-FileHash .\DMZT.APP-Installer.exe | Format-List
 ```
 
-Suma turi būti `A58F44C19A82DC42363A00B2AC4B2468FD30851228D9E46A73442399BA6A91F6`.
-[SHA256SUMS.txt](https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/SHA256SUMS.txt) · [VirusTotal ataskaita](https://www.virustotal.com/gui/file/a58f44c19a82dc42363a00b2ac4b2468fd30851228d9e46a73442399ba6a91f6)
+Suma turi būti `CEC44EFA78A3C429AA23940B63DCC3E2E9CD11EEBCDF60A716923A5FD29D6853`.
+[SHA256SUMS.txt](https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/SHA256SUMS.txt) · [VirusTotal ataskaita](https://www.virustotal.com/gui/file/cec44efa78a3c429aa23940b63dcc3e2e9cd11eebcdf60a716923a5fd29d6853)
 
 Mac kompiuteryje Terminal lange paleisk `shasum -a 256 DMZT.APP-0.9.59-beta.1-mac.dmg`. Suma turi būti `BACDDCB4669D93E498E740476566A0C80BA0DEC94A9EC638BB977291C547C70A`.
 

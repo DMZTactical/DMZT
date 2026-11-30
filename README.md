@@ -8,11 +8,11 @@
 <p align="center"><strong>English</strong> · <a href="README.lt.md">Lietuvių</a> · <a href="https://dmzt.app/">Website</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-Installer.exe"><img src="media/hajin-install-0-9-59-en.svg" width="330" alt="Download DMZT.APP-Installer.exe. Beta 0.9.59-beta.1 for Windows x64."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-Installer.exe"><img src="media/hajin-install-0-9-60-en.svg" width="330" alt="Download DMZT.APP-Installer.exe. Beta 0.9.60-beta.1 for Windows x64."></a>
 <a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-0.9.59-beta.1-mac.dmg"><img src="media/hajin-mac-0-9-59-en.svg" width="330" alt="Download for Mac. Beta 0.9.59-beta.1 for macOS 12 or later, Apple silicon and Intel."></a>
 <br>
 <a href="https://discord.gg/PzCZNqmybB"><img src="media/hajin-community-r2-en.svg" width="330" alt="Join the DMZ Tactical community on Discord for feedback and news."></a>
-<a href="https://github.com/DMZTactical/DMZT/releases/tag/v0.9.59-beta.1"><img src="media/hajin-r3-notes-en.svg" width="330" alt="Release notes on GitHub: what's new in this beta."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/tag/v0.9.60-beta.1"><img src="media/hajin-r3-notes-en.svg" width="330" alt="Release notes on GitHub: what's new in this beta."></a>
 </p>
 
 # DMZ Tactical – Hajin map, loot tracker and raid planner for MW4 DMZ
@@ -54,7 +54,7 @@
 
 ## Get started
 
-1. **Install.** Download [DMZT.APP-Installer.exe](https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-Installer.exe) and run it.
+1. **Install.** Download [DMZT.APP-Installer.exe](https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-Installer.exe) and run it.
 2. **Find.** Search for a key, an item, a location or a grid square.
 3. **Press F8.** Set the game to Borderless or Windowed mode, then press F8 in a raid.
 
@@ -74,8 +74,8 @@
 ## What's next
 
 <picture>
-<source media="(max-width: 600px)" srcset="media/hajin-roadmap-1-0-r13-mobile-en.jpg">
-<img src="media/hajin-roadmap-1-0-r13-en.jpg" width="100%" alt="Roadmap to 1.0, drawn as a raid route on the Hajin map from infil to exfil. Stage 2 Weapon Builder: build your own weapons, Gunsmith prices, Season 1 weapons. Stage 3 Squad search: one queue for the app, F8 and Discord; Duo or Trio formed for you; old and new Activision IDs. Stage 4 Mac: DMZ Tactical on macOS and smaller updates. Stage 5 One account: plans and lists on every PC, the same account on dmzt.app, operators and traits saved. Stage 6 Assistant, in progress: the DMZT Assistant answers your questions in chat, loadout slots so you forget nothing, grab reminders in F8, and what to do next. Stage 7 Smart raid: a route built for your items, an exfil clock and a place card in F8. Stage 8 FOB: a stash advisor for what to sell or keep, operator MIA cost and Prestige. Stage 9 Squad: a live shared raid plan and who carries what. 1.0 Beta: final fixes before 1.0, tested on Windows and Mac. 1.0 Full release for Windows and Mac with code-signed installers and the full assistant. Plans are subject to change.">
+<source media="(max-width: 600px)" srcset="media/hajin-roadmap-1-0-r14-mobile-en.jpg">
+<img src="media/hajin-roadmap-1-0-r14-en.jpg" width="100%" alt="Roadmap to 1.0, drawn as a raid route on the Hajin map from infil to exfil. Stage 2 Weapon Builder: build your own weapons, Gunsmith prices, Season 1 weapons. Stage 3 Squad search: one queue for the app, F8 and Discord; Duo or Trio formed for you; old and new Activision IDs. Stage 4 Mac: DMZ Tactical on macOS and smaller updates. Stage 5 One account: plans and lists on every PC, the same account on dmzt.app, operators and traits saved. Stage 6 Assistant: the DMZT Assistant answers your questions in chat, loadout slots so you forget nothing, grab reminders in F8, and what to do next. Stage 7 Smart raid, in progress: a route built for your items, an exfil clock and a place card in F8. Stage 8 FOB: a stash advisor for what to sell or keep, operator MIA cost and Prestige. Stage 9 Squad: a live shared raid plan and who carries what. 1.0 Beta: final fixes before 1.0, tested on Windows and Mac. 1.0 Full release for Windows and Mac with code-signed installers and the full assistant. Plans are subject to change.">
 </picture>
 
 <p align="center">Follow progress on <a href="https://discord.gg/PzCZNqmybB">Discord</a>.</p>
@@ -88,8 +88,8 @@ Open Terminal in the folder with the installer and run:
 Get-FileHash .\DMZT.APP-Installer.exe | Format-List
 ```
 
-The hash must match `A58F44C19A82DC42363A00B2AC4B2468FD30851228D9E46A73442399BA6A91F6`.
-[SHA256SUMS.txt](https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/SHA256SUMS.txt) · [VirusTotal report](https://www.virustotal.com/gui/file/a58f44c19a82dc42363a00b2ac4b2468fd30851228d9e46a73442399ba6a91f6)
+The hash must match `CEC44EFA78A3C429AA23940B63DCC3E2E9CD11EEBCDF60A716923A5FD29D6853`.
+[SHA256SUMS.txt](https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/SHA256SUMS.txt) · [VirusTotal report](https://www.virustotal.com/gui/file/cec44efa78a3c429aa23940b63dcc3e2e9cd11eebcdf60a716923a5fd29d6853)
 
 On a Mac, run `shasum -a 256 DMZT.APP-0.9.59-beta.1-mac.dmg` in Terminal. The hash must match `BACDDCB4669D93E498E740476566A0C80BA0DEC94A9EC638BB977291C547C70A`.
 
