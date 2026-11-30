@@ -9,7 +9,7 @@
 
 <p align="center">
 <a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-Installer.exe"><img src="media/hajin-install-0-9-60-en.svg" width="330" alt="Download DMZT.APP-Installer.exe. Beta 0.9.60-beta.1 for Windows x64."></a>
-<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-0.9.59-beta.1-mac.dmg"><img src="media/hajin-mac-0-9-59-en.svg" width="330" alt="Download for Mac. Beta 0.9.59-beta.1 for macOS 12 or later, Apple silicon and Intel."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-0.9.60-beta.1-mac.dmg"><img src="media/hajin-mac-0-9-60-en.svg" width="330" alt="Download for Mac. Beta 0.9.60-beta.1 for macOS 12 or later, Apple silicon and Intel."></a>
 <br>
 <a href="https://discord.gg/PzCZNqmybB"><img src="media/hajin-community-r2-en.svg" width="330" alt="Join the DMZ Tactical community on Discord for feedback and news."></a>
 <a href="https://github.com/DMZTactical/DMZT/releases/tag/v0.9.60-beta.1"><img src="media/hajin-r3-notes-en.svg" width="330" alt="Release notes on GitHub: what's new in this beta."></a>
@@ -60,7 +60,7 @@
 
 **Already using the beta?** Open Settings and choose **Check for updates**. If no update appears, download the installer above and run it. Your plans and settings stay.
 
-**On a Mac?** Download [DMZT.APP-0.9.59-beta.1-mac.dmg](https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-0.9.59-beta.1-mac.dmg), open it and drag DMZT onto Applications. The first time, open DMZT and choose Done, then open System Settings, Privacy & Security, choose Open Anyway next to DMZT and enter your password. The Mac version has the map, plans, the Loot List, X01, your profile and squad search; the F8 overlay is Windows only.
+**On a Mac?** Download [DMZT.APP-0.9.60-beta.1-mac.dmg](https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-0.9.60-beta.1-mac.dmg), open it and drag DMZT onto Applications. The first time, open DMZT and choose Done, then open System Settings, Privacy & Security, choose Open Anyway next to DMZT and enter your password. The Mac version has the map, plans, the Loot List, X01, your profile and squad search; the F8 overlay is Windows only.
 
 **Map not loading?** Install [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/#download) and start the app again.
 
@@ -91,7 +91,7 @@ Get-FileHash .\DMZT.APP-Installer.exe | Format-List
 The hash must match `CEC44EFA78A3C429AA23940B63DCC3E2E9CD11EEBCDF60A716923A5FD29D6853`.
 [SHA256SUMS.txt](https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/SHA256SUMS.txt) · [VirusTotal report](https://www.virustotal.com/gui/file/cec44efa78a3c429aa23940b63dcc3e2e9cd11eebcdf60a716923a5fd29d6853)
 
-On a Mac, run `shasum -a 256 DMZT.APP-0.9.59-beta.1-mac.dmg` in Terminal. The hash must match `BACDDCB4669D93E498E740476566A0C80BA0DEC94A9EC638BB977291C547C70A`.
+On a Mac, run `shasum -a 256 DMZT.APP-0.9.60-beta.1-mac.dmg` in Terminal. The hash must match `CF7BE53748BC6E4D26B54E2E56DF402F7C406F5E0B27294C9F18115BE98E9AE4`.
 
 The installer isn't code-signed yet, so Windows SmartScreen or some antivirus apps may warn about it. The Mac app has no Apple developer signature yet, so macOS asks you once to allow it. Updates are verified with a signed manifest and file hashes.
 

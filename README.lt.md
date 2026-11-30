@@ -9,7 +9,7 @@
 
 <p align="center">
 <a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-Installer.exe"><img src="media/hajin-install-0-9-60-lt.svg" width="330" alt="Atsisiųsk DMZT.APP-Installer.exe. Bandomoji versija 0.9.60-beta.1, Windows x64."></a>
-<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-0.9.59-beta.1-mac.dmg"><img src="media/hajin-mac-0-9-59-lt.svg" width="330" alt="Atsisiųsk Mac versiją. Bandomoji versija 0.9.59-beta.1, macOS 12 ar naujesnė, Apple silicon ir Intel."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-0.9.60-beta.1-mac.dmg"><img src="media/hajin-mac-0-9-60-lt.svg" width="330" alt="Atsisiųsk Mac versiją. Bandomoji versija 0.9.60-beta.1, macOS 12 ar naujesnė, Apple silicon ir Intel."></a>
 <br>
 <a href="https://discord.gg/PzCZNqmybB"><img src="media/hajin-community-r2-lt.svg" width="330" alt="Prisijunk prie DMZ Tactical bendruomenės Discord serveryje: pasiūlymai ir naujienos."></a>
 <a href="https://github.com/DMZTactical/DMZT/releases/tag/v0.9.60-beta.1"><img src="media/hajin-r3-notes-lt.svg" width="330" alt="Kas naujo: šios versijos pakeitimai GitHub svetainėje."></a>
@@ -60,7 +60,7 @@
 
 **Jau naudoji bandomąją versiją?** Atverk Nustatymus ir pasirink **Tikrinti atnaujinimus**. Jei atnaujinimas nepasirodo, atsisiųsk diegimo failą ir paleisk jį. Planai ir nustatymai išlieka.
 
-**Naudoji Mac?** Atsisiųsk [DMZT.APP-0.9.59-beta.1-mac.dmg](https://github.com/DMZTactical/DMZT/releases/download/v0.9.59-beta.1/DMZT.APP-0.9.59-beta.1-mac.dmg), atverk jį ir nutempk DMZT į Applications. Pirmą kartą paleisk DMZT, pasirink Done, tada atverk System Settings, skiltį Privacy & Security, prie DMZT pasirink Open Anyway ir įvesk slaptažodį. Mac versijoje yra žemėlapis, planai, "Ką surinkti", X01, profilis ir komandos paieška; langas virš žaidimo (F8) veikia tik Windows.
+**Naudoji Mac?** Atsisiųsk [DMZT.APP-0.9.60-beta.1-mac.dmg](https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/DMZT.APP-0.9.60-beta.1-mac.dmg), atverk jį ir nutempk DMZT į Applications. Pirmą kartą paleisk DMZT, pasirink Done, tada atverk System Settings, skiltį Privacy & Security, prie DMZT pasirink Open Anyway ir įvesk slaptažodį. Mac versijoje yra žemėlapis, planai, "Ką surinkti", X01, profilis ir komandos paieška; langas virš žaidimo (F8) veikia tik Windows.
 
 **Žemėlapis neįsikelia?** Įdiek [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/#download) ir paleisk programą iš naujo.
 
@@ -91,7 +91,7 @@ Get-FileHash .\DMZT.APP-Installer.exe | Format-List
 Suma turi būti `CEC44EFA78A3C429AA23940B63DCC3E2E9CD11EEBCDF60A716923A5FD29D6853`.
 [SHA256SUMS.txt](https://github.com/DMZTactical/DMZT/releases/download/v0.9.60-beta.1/SHA256SUMS.txt) · [VirusTotal ataskaita](https://www.virustotal.com/gui/file/cec44efa78a3c429aa23940b63dcc3e2e9cd11eebcdf60a716923a5fd29d6853)
 
-Mac kompiuteryje Terminal lange paleisk `shasum -a 256 DMZT.APP-0.9.59-beta.1-mac.dmg`. Suma turi būti `BACDDCB4669D93E498E740476566A0C80BA0DEC94A9EC638BB977291C547C70A`.
+Mac kompiuteryje Terminal lange paleisk `shasum -a 256 DMZT.APP-0.9.60-beta.1-mac.dmg`. Suma turi būti `CF7BE53748BC6E4D26B54E2E56DF402F7C406F5E0B27294C9F18115BE98E9AE4`.
 
 Diegimo failas dar neturi skaitmeninio parašo, todėl Windows SmartScreen ar kai kurios antivirusinės programos gali įspėti. Mac programa dar neturi Apple kūrėjo parašo, todėl macOS vieną kartą paprašo ją leisti. Atnaujinimai tikrinami pagal pasirašytą sąrašą ir kontrolines sumas.
 
