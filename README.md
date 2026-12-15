@@ -8,11 +8,11 @@
 <p align="center"><strong>English</strong> · <a href="README.lt.md">Lietuvių</a> · <a href="https://dmzt.app/">Website</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.61-beta.1/DMZT.APP-Installer.exe"><img src="media/hajin-install-0-9-61-en.svg" width="330" alt="Download DMZT.APP-Installer.exe. Beta 0.9.61-beta.1 for Windows x64."></a>
-<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.61-beta.1/DMZT.APP-0.9.61-beta.1-mac.dmg"><img src="media/hajin-mac-0-9-61-en.svg" width="330" alt="Download for Mac. Beta 0.9.61-beta.1 for macOS 12 or later, Apple silicon and Intel."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.62-beta.1/DMZT.APP-Installer.exe"><img src="media/hajin-install-0-9-62-en.svg" width="330" alt="Download DMZT.APP-Installer.exe. Beta 0.9.62-beta.1 for Windows x64."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/download/v0.9.62-beta.1/DMZT.APP-0.9.62-beta.1-mac.dmg"><img src="media/hajin-mac-0-9-62-en.svg" width="330" alt="Download for Mac. Beta 0.9.62-beta.1 for macOS 12 or later, Apple silicon and Intel."></a>
 <br>
 <a href="https://discord.gg/PzCZNqmybB"><img src="media/hajin-community-r2-en.svg" width="330" alt="Join the DMZ Tactical community on Discord for feedback and news."></a>
-<a href="https://github.com/DMZTactical/DMZT/releases/tag/v0.9.61-beta.1"><img src="media/hajin-r3-notes-en.svg" width="330" alt="Release notes on GitHub: what's new in this beta."></a>
+<a href="https://github.com/DMZTactical/DMZT/releases/tag/v0.9.62-beta.1"><img src="media/hajin-r3-notes-en.svg" width="330" alt="Release notes on GitHub: what's new in this beta."></a>
 </p>
 
 # DMZ Tactical – Hajin map, loot tracker and raid planner for MW4 DMZ
@@ -54,13 +54,13 @@
 
 ## Get started
 
-1. **Install.** Download [DMZT.APP-Installer.exe](https://github.com/DMZTactical/DMZT/releases/download/v0.9.61-beta.1/DMZT.APP-Installer.exe) and run it.
+1. **Install.** Download [DMZT.APP-Installer.exe](https://github.com/DMZTactical/DMZT/releases/download/v0.9.62-beta.1/DMZT.APP-Installer.exe) and run it.
 2. **Find.** Search for a key, an item, a location or a grid square.
 3. **Press F8.** Set the game to Borderless or Windowed mode, then press F8 in a raid.
 
 **Already using the beta?** Open Settings and choose **Check for updates**. If no update appears, download the installer above and run it. Your plans and settings stay.
 
-**On a Mac?** Download [DMZT.APP-0.9.61-beta.1-mac.dmg](https://github.com/DMZTactical/DMZT/releases/download/v0.9.61-beta.1/DMZT.APP-0.9.61-beta.1-mac.dmg), open it and drag DMZT onto Applications. The first time, open DMZT and choose Done, then open System Settings, Privacy & Security, choose Open Anyway next to DMZT and enter your password. The Mac version has the map, plans, the Loot List, X01, your profile and squad search; the F8 overlay is Windows only.
+**On a Mac?** Download [DMZT.APP-0.9.62-beta.1-mac.dmg](https://github.com/DMZTactical/DMZT/releases/download/v0.9.62-beta.1/DMZT.APP-0.9.62-beta.1-mac.dmg), open it and drag DMZT onto Applications. The first time, open DMZT and choose Done, then open System Settings, Privacy & Security, choose Open Anyway next to DMZT and enter your password. The Mac version has the map, plans, the Loot List, X01, your profile and squad search; the F8 overlay is Windows only.
 
 **Map not loading?** Install [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/#download) and start the app again.
 
@@ -88,10 +88,10 @@ Open Terminal in the folder with the installer and run:
 Get-FileHash .\DMZT.APP-Installer.exe | Format-List
 ```
 
-The hash must match `ECCEBD238BA24404732938CF04130EC765A2EFE9FF0F19DEF481900E1A60B338`.
-[SHA256SUMS.txt](https://github.com/DMZTactical/DMZT/releases/download/v0.9.61-beta.1/SHA256SUMS.txt) · [VirusTotal report](https://www.virustotal.com/gui/file/eccebd238ba24404732938cf04130ec765a2efe9ff0f19def481900e1a60b338)
+The hash must match `924AB93041AA9E524264A7DA365471AC153AC6BA8755A28976BE151FA7C283AC`.
+[SHA256SUMS.txt](https://github.com/DMZTactical/DMZT/releases/download/v0.9.62-beta.1/SHA256SUMS.txt) · [VirusTotal report](https://www.virustotal.com/gui/file/924ab93041aa9e524264a7da365471ac153ac6ba8755a28976be151fa7c283ac)
 
-On a Mac, run `shasum -a 256 DMZT.APP-0.9.61-beta.1-mac.dmg` in Terminal. The hash must match `5FA4635F1A4D62BA50C471B2660A843A5E9BB80D382CE7187322601EF91984C3`.
+On a Mac, run `shasum -a 256 DMZT.APP-0.9.62-beta.1-mac.dmg` in Terminal. The hash must match `BD21887DEEDEBBB1B11F6E1EA12F19D13A8486D86C5572A24044593B5C1F5E0A`.
 
 The installer isn't code-signed yet, so Windows SmartScreen or some antivirus apps may warn about it. The Mac app has no Apple developer signature yet, so macOS asks you once to allow it. Updates are verified with a signed manifest and file hashes.
 
